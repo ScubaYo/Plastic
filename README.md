@@ -6,7 +6,7 @@ A screen clip recorder for Windows. It records in the background, and a hotkey s
 
 This page is for updating PLASTIC. The installer is not here: it comes from the person who shared PLASTIC with you.
 
-Needs 64-bit Windows 11, or an up to date Windows 10. Clips stay on your own PC.
+Needs 64-bit Windows 11, or an up to date Windows 10. Clips stay on your own PC. See [Privacy](PRIVACY.md) for what PLASTIC records and where it goes.
 
 ## Updates
 

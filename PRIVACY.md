@@ -35,4 +35,4 @@ If you record a call, tell the people in it first. In some places the law says e
 
 ## Removing everything
 
-Close PLASTIC, then delete its folder, your clips folder and the playback footage folder. Empty the Recycle Bin to remove deleted clips for good.
+Your clips and playback footage are inside the PLASTIC folder, unless you chose other folders in Settings. Move the clips you want to keep somewhere else first. Then close PLASTIC and delete the PLASTIC folder, and any other folders you chose. Empty the Recycle Bin to remove deleted clips for good.

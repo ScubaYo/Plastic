@@ -9,6 +9,7 @@ While recording is on, PLASTIC keeps recording:
 - **Your screen.** Everything on the monitor you picked, including messages, names and anything else that is showing.
 - **Your sound.** Everything your PC plays, or only the apps you pick. This can include the voices of people in a call.
 - **Your microphone**, unless you turn it off in Settings.
+- **Your webcam (Beta)**, only if you turn it on in Settings. It is off by default, and the picture stays on your PC as part of your playback and clips.
 
 You can stop recording at any time with the switch in PLASTIC.
 

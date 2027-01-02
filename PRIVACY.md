@@ -38,4 +38,4 @@ If you record a call, tell the people in it first. In some places the law says e
 
 ## Removing everything
 
-Your clips and playback footage are inside the DEJA folder (called PLASTIC if you installed it before the new name), unless you chose other folders in Settings. Move the clips you want to keep somewhere else first. Then close Deja and delete the DEJA folder, and any other folders you chose. Empty the Recycle Bin to remove deleted clips for good.
+Your clips and playback footage are in the DEJA folder, unless you picked other folders in Settings. First, move any clips you want to keep somewhere else. Then close Deja, delete the DEJA folder and any other folders you picked, and empty the Recycle Bin.

@@ -1,6 +1,6 @@
 # Deja
 
-A screen clip recorder for Windows. It records in the background, and a hotkey saves the last moments as a clip. It used to be called PLASTIC.
+A screen clip recorder for Windows. It records in the background, and a hotkey saves the last moments as a clip.
 
 ## Updates only
 

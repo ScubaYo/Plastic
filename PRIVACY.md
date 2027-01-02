@@ -20,6 +20,8 @@ Everything is saved on your own PC, in folders you can choose in Settings.
 - **Playback footage** is the last stretch of recording, 2 hours unless you change it. The oldest part is deleted as new footage comes in. It stays on your PC when PLASTIC is closed.
 - **Clips and screenshots** stay until you delete them. Deleted ones go to the Recycle Bin.
 - **Trimmed clips** keep the parts you cut off, so you can bring them back. The full clip is in the Full clips folder, inside your clips folder. Copies you send only have the trimmed part.
+- **The sounds of your clips** are also kept app by app in the Full clips folder, with the names of the apps that played, so you can change how loud each one is. Those files stay on your PC. Copies you send only have the finished sound.
+- **Blend** saves its videos in the Blends folder, inside your clips folder. If you add music, a copy of the song is kept with PLASTIC's own files. Both stay on your PC.
 - **A log file** helps find problems. It has error messages, the parts in your PC, and sometimes the names of games and clips. It is never sent anywhere by PLASTIC.
 
 PLASTIC checks if your hotkeys are pressed. It does not save what you type.
